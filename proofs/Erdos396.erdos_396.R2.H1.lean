@@ -67,7 +67,7 @@ theorem OMA.solution : OMA.R_Erdos396_erdos_396_R2.H1 := by
   refine ⟨B.factorial ^ ((k + 2) * (k + 2)), hM, ?_, ?_⟩
   · intro p hp hpM
     exact (Nat.Prime.dvd_factorial hp).mp (hp.dvd_of_dvd_pow hpM)
-  · intro t p hp hpB
+  · intro t p hp hpB n
     have hpe : p ^ ((k + 2) * (k + 2)) ∣ B.factorial ^ ((k + 2) * (k + 2)) :=
       pow_dvd_pow_of_dvd ((Nat.Prime.dvd_factorial hp).mpr hpB) _
     have hMt : B.factorial ^ ((k + 2) * (k + 2)) ≤ B.factorial ^ ((k + 2) * (k + 2)) * (t + 1) :=
