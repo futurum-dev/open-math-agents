@@ -7,7 +7,10 @@ import Mathlib
 /-! Charging argument: every four-point line is the affine span of a two-element subset of G (when it
 has three points outside U, by hypothesis) or of a two-element subset of U (otherwise at least two of
 its four points lie in U, and two distinct points determine the line). So the set of four-point
-lines is contained in the image of the two-element subsets of G and of U under the span map. -/
+lines is contained in the image of the two-element subsets of G and of U under the span map.
+
+Source: The lemmas four_points and line_through are taken from the merged reduction file
+reductions/Erdos101.erdos_101.R1.lean of this repository. -/
 
 namespace OMA101Charge
 
