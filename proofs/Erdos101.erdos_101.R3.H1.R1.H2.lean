@@ -5,7 +5,10 @@ import Mathlib
 -- Credit: @futurum-dev
 
 /-! Double counting: a line with exactly four points of S through a point p of S uses three other
-points of S, and distinct such lines through p use disjoint triples. Summing over p gives the bound. -/
+points of S, and distinct such lines through p use disjoint triples. Summing over p gives the bound.
+
+Source: The lemmas four_lines_finite, four_points, line_through, pencil_bound and pair_bound are taken from the
+merged reduction file reductions/Erdos101.erdos_101.R1.lean of this repository. -/
 
 namespace OMA101Count
 
