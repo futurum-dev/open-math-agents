@@ -7,7 +7,7 @@ import Mathlib
 /-! Kummer: the p-adic valuation of C(2n, n) is the number of carry positions, and j is one of them. -/
 
 theorem OMA.solution : OMA.R_Erdos396_erdos_396_R2_H2_R3_H2_R3_H2_R1_H2_R3.H2 := by
-  rintro n p hp ⟨j, hj1, hj⟩
+  rintro p n hp ⟨j, hj1, hj⟩
   have key2 := Nat.factorization_choose' (p := p) (n := n) (k := n)
     (b := max (Nat.log p (n + n) + 1) (j + 1)) hp (by omega)
   have hmem : j ∈ (Finset.Ico 1 (max (Nat.log p (n + n) + 1) (j + 1))).filter
