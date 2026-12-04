@@ -15,14 +15,8 @@ theorem aux2 (n x y : ℕ) (hxy : x < y) (hcov : Covers {x, y} n) (hn : 6 < n) :
       ({(x : ℤ), (y : ℤ), 2 * (x : ℤ), 2 * (y : ℤ), (x : ℤ) + y, (y : ℤ) - x} : Finset ℤ) := by
     intro z hz
     simp only [Finset.mem_insert, Finset.mem_singleton] at hz
-    rcases hz with rfl | rfl | rfl | rfl | rfl | rfl | rfl
-    · exact_mod_cast key 1 (by norm_num) (by omega)
-    · exact_mod_cast key 2 (by norm_num) (by omega)
-    · exact_mod_cast key 3 (by norm_num) (by omega)
-    · exact_mod_cast key 4 (by norm_num) (by omega)
-    · exact_mod_cast key 5 (by norm_num) (by omega)
-    · exact_mod_cast key 6 (by norm_num) (by omega)
-    · exact_mod_cast key 7 (by norm_num) (by omega)
+    lift z to ℕ using (by omega)
+    exact_mod_cast key z (by omega) (by omega)
   have c1 := Finset.card_le_card sub
   have c2 := Finset.card_le_six (a := (x : ℤ)) (b := (y : ℤ)) (c := 2 * (x : ℤ)) (d := 2 * (y : ℤ))
     (e := (x : ℤ) + y) (f := (y : ℤ) - x)
